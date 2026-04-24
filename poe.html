@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Narsæt | 深淵與密林之境</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Special+Elite&family=Noto+Sans+Runic&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="scanline"></div>
+    <div class="rune-bg">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ ᚷ ᚹ ᚺ ᚻ ᛁ ᛃ ᛇ ᛈ ᛉ ᛋ ᛏ ᛒ ᛖ ᛗ ᛚ ᛜ ᛞ ᛟ</div>
+
+    <div class="main-wrapper">
+        <header class="druid-watcher">
+            <svg viewBox="0 0 100 100" class="druid-icon" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 10 C30 10 15 30 15 50 C15 70 20 80 30 85 L30 95 L70 95 L70 85 C80 80 85 70 85 50 C85 30 70 10 50 10 Z M50 25 C60 25 65 30 65 40 C65 50 60 55 50 55 C40 55 35 50 35 40 C35 30 40 25 50 25 Z" fill="currentColor"/>
+                <path d="M25 15 L10 5 L15 25 Z" fill="currentColor"/>
+                <path d="M75 15 L90 5 L85 25 Z" fill="currentColor"/>
+            </svg>
+            <div class="druid-whisper">—— 古老長者正注視著 ——</div>
+        </header>
+
+        <main class="container">
+            <h1 class="logo glitch" data-text="NARSÆT">NARSÆT</h1>
+            <p class="subtitle">自然密教與深淵恐懼的交匯點</p>
+            
+            <section class="card">
+                <div class="image-area">
+                    <div class="glitch-text">OBSERVING...</div>
+                </div>
+                <div class="info-panel">
+                    <h2 class="species-name">【實體：藍寶石】</h2>
+                    <p class="rune-binding">ᛒᛖᚱᛋᛖᚱᚲᛖᚱ</p> 
+                    <div class="sanity-meter">理智值: <span>24%</span></div>
+                    <button class="vibe-button" onclick="changeVibe()" style="margin-top:15px; border:1px solid var(--accent); background:none; color:var(--accent); cursor:pointer;">切換視界</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
